@@ -1,0 +1,41 @@
+{
+  "scene_hz": 24,
+  "display_hz": 30,
+  "state_smoothing": 0.12,
+  "black": [
+    1,
+    0,
+    13
+  ],
+  "white": [
+    244,
+    254,
+    254
+  ],
+  "tone_gamma": 1.53,
+  "beam_softness": 0.56,
+  "chroma_dx": 0.02,
+  "chroma_dy": 1.65,
+  "bloom_radius": 9.0,
+  "bloom_gain": 0.16,
+  "bloom_threshold": 0.64,
+  "bloom_color": [
+    113,
+    240,
+    233
+  ],
+  "jitter_x": 0,
+  "jitter_y": 0,
+  "dip_depth": 0.285,
+  "dip_hz": 3.7,
+  "dip_seconds": 0.16,
+  "seed": 29,
+  "screen_x": 0.7,
+  "screen_y": 1.22,
+  "screen_hz": 3.2,
+  "grain": 2.55,
+  "grain_hz": 24,
+  "white_lines": 0,
+  "screen_rebound": 0,
+  "dip_vertical": 0.84
+}
