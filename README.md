@@ -1,3 +1,5 @@
+![retro-tv-signal-skill-banner](assets/retro-signal-banner.png)
+
 # Retro TV Signal
 
 An Agent Skill and local video filter for a restrained software CRT look. Scene sampling and display effects run on separate clocks: a held pose can stay still while the light, grain or raster changes. The filter takes your existing video or rendered motion graphics and writes a new file.
